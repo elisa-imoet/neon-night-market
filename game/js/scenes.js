@@ -1,4 +1,4 @@
-// scenes.js — three dense neon market scenes, differences hidden by design
+// scenes.js — three dense neon market scenes, differences hidden by design, fresh angle vs Twin/Lantern field
 export const LEVELS=[
  {name:"Lantern Row",sky:["#1b0b4d","#6d0f4d"],signs:["NOODLE","SATE","KOPI","BAKSO","ES TEH","MARTABAK"],diffCount:10,seed:7},
  {name:"Seafood Alley",sky:["#042f4d","#0a6d6d"],signs:["UDANG","CUMI","IKAN","KERANG","SAMBAL","NASI"],diffCount:11,seed:19},

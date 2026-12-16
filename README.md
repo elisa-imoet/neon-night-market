@@ -1,2 +1,6 @@
 # Neon Night Market — Spot the Difference
 Three dense neon market scenes (Lantern Row 10, Seafood Alley 11, Midnight Dessert 12 differences). Huge side-by-side panels, markers, big Found counter, click either panel, hint, hearts, streak, timer, keyboard support, WebAudio synth. Static files under game/, offline. Play: node serve.ts
+
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/elisa-imoet/neon-night-market/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/elisa-imoet/neon-night-market/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
